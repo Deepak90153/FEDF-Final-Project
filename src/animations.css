@@ -1,0 +1,195 @@
+/* Animations for different sections */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Modal animations */
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    backdrop-filter: blur(0);
+  }
+  to {
+    opacity: 1;
+    backdrop-filter: blur(5px);
+  }
+}
+
+@keyframes modalSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Apply animations to sections */
+.hero {
+  animation: fadeInUp 1s ease-out;
+}
+
+.events, .gallery, .help-section, .contact-section {
+  opacity: 0;
+  animation: fadeInUp 1s ease-out forwards;
+}
+
+/* Stagger gallery images */
+.gallery-grid img {
+  opacity: 0;
+  animation: scaleIn 0.6s ease-out forwards;
+}
+
+.gallery-grid img:nth-child(1) { animation-delay: 0.2s; }
+.gallery-grid img:nth-child(2) { animation-delay: 0.4s; }
+.gallery-grid img:nth-child(3) { animation-delay: 0.6s; }
+
+/* Upcoming events animations */
+.upcoming-events h2 {
+  opacity: 0;
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.upcoming-event-card {
+  opacity: 0;
+  animation: slideInRight 0.8s ease-out forwards;
+}
+
+/* Stagger event cards */
+.upcoming-event-card:nth-child(1) { animation-delay: 0.2s; }
+.upcoming-event-card:nth-child(2) { animation-delay: 0.4s; }
+.upcoming-event-card:nth-child(3) { animation-delay: 0.6s; }
+.upcoming-event-card:nth-child(4) { animation-delay: 0.8s; }
+.upcoming-event-card:nth-child(5) { animation-delay: 1s; }
+
+/* Enhanced hover effects */
+.upcoming-event-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.upcoming-event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 28px rgba(57,73,171,0.18);
+}
+
+/* Modal animations */
+.modal {
+  animation: modalFadeIn 0.3s ease-out;
+  backdrop-filter: blur(5px);
+}
+
+.modal-content {
+  animation: modalSlideUp 0.4s ease-out;
+}
+
+/* Button animations */
+.btn {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.btn:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Navbar animations */
+.nav-links li a {
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.nav-links li a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background: currentColor;
+  transition: width 0.3s ease;
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+/* Footer animations */
+.footer-links li {
+  transition: transform 0.2s ease;
+}
+
+.footer-links li:hover {
+  transform: translateX(5px);
+}
+
+/* Form field animations */
+.student-login-form input,
+.organizer-login-form input,
+.organizer-add-form input,
+.organizer-add-form textarea,
+.feedback-form input,
+.feedback-textarea {
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.student-login-form input:focus,
+.organizer-login-form input:focus,
+.organizer-add-form input:focus,
+.organizer-add-form textarea:focus,
+.feedback-form input:focus,
+.feedback-textarea:focus {
+  border-color: #6e8efb;
+  box-shadow: 0 0 0 3px rgba(110,142,251,0.1);
+}
+
+/* Loading animation */
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+
+.loading {
+  animation: pulse 1.5s ease-in-out infinite;
+}

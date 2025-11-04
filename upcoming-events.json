@@ -1,0 +1,39 @@
+[
+  {
+    "title": "AI & ML Symposium",
+    "date": "2025-10-05",
+    "time": "10:00 AM",
+    "description": "A day-long symposium on Artificial Intelligence and Machine Learning with expert speakers and hands-on sessions."
+  },
+  {
+    "title": "Cultural Fest",
+    "date": "2025-10-12",
+    "time": "6:00 PM",
+    "description": "An evening of music, dance, and drama performances by students from various colleges."
+  },
+  {
+    "title": "Sports Carnival",
+    "date": "2025-10-20",
+    "time": "8:00 AM",
+    "description": "Inter-college sports competitions including football, cricket, and badminton."
+  }
+  ,
+  {
+    "title": "Hackathon",
+    "date": "2025-11-10",
+    "time": "9:00 AM",
+    "description": "48-hour hackathon for student innovators and teams."
+  },
+  {
+    "title": "Workshop Day",
+    "date": "2025-11-15",
+    "time": "11:00 AM",
+    "description": "Multiple parallel workshops by industry experts on web development, cloud and AI."
+  },
+  {
+    "title": "Fun Fair",
+    "date": "2025-11-20",
+    "time": "4:00 PM",
+    "description": "Games, food stalls, and informal competitions across the campus."
+  }
+]

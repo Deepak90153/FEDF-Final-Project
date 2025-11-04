@@ -1,0 +1,25 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "title": "Technical Symposium",
+      "date": "2025-11-15",
+      "time": "09:00",
+      "description": "A technical symposium featuring cutting-edge presentations and workshops."
+    },
+    {
+      "id": "2",
+      "title": "Cultural Night",
+      "date": "2025-11-16",
+      "time": "18:00",
+      "description": "An evening of music, dance, and cultural performances."
+    },
+    {
+      "id": "3",
+      "title": "Sports Tournament",
+      "date": "2025-11-17",
+      "time": "10:00",
+      "description": "Inter-college sports competitions including cricket, football, and athletics."
+    }
+  ]
+}
